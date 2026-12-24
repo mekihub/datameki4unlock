@@ -1,0 +1,15 @@
+{
+  "id": "VwAtpG",
+  "destination": "https://meki4unlock.vercel.app/create-link",
+  "title": "Hlo",
+  "tasks": [
+    {
+      "type": "discord_join",
+      "label": "Join Discord",
+      "url": "https://meki4unlock.vercel.app/ZNrtjL",
+      "seconds": 0
+    }
+  ],
+  "createdAt": "2026-12-24T05:27:32.750Z",
+  "version": 1
+}
