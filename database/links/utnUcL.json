@@ -1,0 +1,15 @@
+{
+  "id": "utnUcL",
+  "destination": "https://meki4unlock.vercel.app/create-link",
+  "title": "Hai",
+  "tasks": [
+    {
+      "type": "youtube_subscribe",
+      "label": "Subscribe YouTube",
+      "url": "https://meki4unlock.vercel.app/create-link",
+      "seconds": 30
+    }
+  ],
+  "createdAt": "2026-12-24T04:54:01.857Z",
+  "version": 1
+}
