@@ -1,0 +1,16 @@
+{
+  "id": "SuscYQ",
+  "destination": "https://meki4unlock.vercel.app/",
+  "title": "my web",
+  "tasks": [
+    {
+      "type": "youtube_subscribe",
+      "label": "Subscribe",
+      "url": "https://youtube.com/@sticknova3d",
+      "seconds": 15
+    }
+  ],
+  "createdBy": null,
+  "createdAt": "2026-12-24T06:50:23.267Z",
+  "version": 1
+}
