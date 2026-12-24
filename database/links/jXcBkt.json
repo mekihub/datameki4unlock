@@ -1,0 +1,16 @@
+{
+  "id": "jXcBkt",
+  "destination": "https://meki4unlock.vercel.app/",
+  "title": "Anjay",
+  "tasks": [
+    {
+      "type": "discord_join",
+      "label": "Join Discord",
+      "url": "https://discord.gg/JTKJcjKcH",
+      "seconds": 5
+    }
+  ],
+  "createdBy": "1561962708461428828",
+  "createdAt": "2026-12-24T06:34:09.230Z",
+  "version": 1
+}
