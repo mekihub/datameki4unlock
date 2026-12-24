@@ -1,0 +1,22 @@
+{
+  "id": "GY4SdZ",
+  "destination": "https://key.mekinjir.my.id",
+  "title": "Get key meki hub",
+  "tasks": [
+    {
+      "type": "discord_join",
+      "label": "Join Discord",
+      "url": "https://discord.gg/AT4JTWcJvw",
+      "seconds": 5
+    },
+    {
+      "type": "tiktok_follow",
+      "label": "Follow TikTok",
+      "url": "https://www.tiktok.com/@mekinjir",
+      "seconds": 5
+    }
+  ],
+  "createdBy": "1561962708461428828",
+  "createdAt": "2026-12-24T06:45:23.803Z",
+  "version": 1
+}
